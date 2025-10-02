@@ -1,0 +1,161 @@
+body {
+  font-family: Arial, "MS Trebuchet", sans-serif;
+}
+.noscroll,
+body.noscroll,
+#surveyContainer.noscroll {
+  overflow: hidden;
+  width: 99%;
+}
+.align-right {
+  text-align: right;
+}
+#survey .sq-mgshelf-container {
+  margin: 0 auto 20px;
+  position: relative;
+}
+#survey .sq-mgshelf-container .sq-mgshelf-loading {
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: #fff;
+  position: absolute;
+  z-index: 12;
+}
+  #survey .sq-mgshelf-loading .sq-mgshelf-loader {
+    width: 100px;
+    margin: auto;
+  }
+    #survey .sq-mgshelf-loading .sq-mgshelf-loader .fa-spinner {
+      font-size: 100px;
+      margin: auto;
+    }
+  #survey .sq-mgshelf-loading .sq-mgshelf-delay {
+    width: 120px;
+    margin: auto;
+  }
+    #survey .sq-mgshelf-loading .sq-mgshelf-delay .sq-mgshelf-delay-counter {
+      font-size: 200px;
+      margin: auto;
+    }
+  #survey .sq-mgshelf-loading .sq-mgshelf-completed-message {
+    font-size: 30px;
+    text-align: center;
+    padding-top: 200px;
+  }
+
+#survey .sq-mgshelf-container .sq-mgshelf-cart {
+  height: 50px;
+  position: relative;
+}
+  #survey .sq-mgshelf-cart .sq-mgshelf-cart-icon {
+    color: #f80;
+    cursor: pointer;
+    right: 5px;
+    position: absolute;
+  }
+    #survey .sq-mgshelf-cart .sq-mgshelf-cart-icon .fa-shopping-cart {
+
+    }
+
+.cart-modal table.cart .even {
+  background-color: #eee;
+}
+  .cart-modal table.cart td.name {
+    width: 57%;
+  }
+  .cart-modal table.cart td.price {
+    width: 50px;
+  }
+  .cart-modal table.cart td.desc {
+    width: 50px;
+  }
+  .cart-modal table.cart td.subtotal {
+    width: 75px;
+  }
+  .cart-modal table.cart td {
+    padding: 5px;
+  }
+    .cart-modal table.cart td input {
+      width: 30px;
+    }
+    .cart-modal table.cart td .fa-times-circle {
+      color: #f80;
+      font-size: 1.4em;
+      cursor: pointer;
+    }
+
+#survey .sq-mgshelf-container .sq-mgshelf-magnify-container {
+  position: relative;
+  margin-bottom: 10px;
+}
+  #survey .sq-mgshelf-magnify-container .sq-mgshelf-magnify {
+    position: relative;
+  }
+  #survey .sq-mgshelf-magnify-container .sq-mgshelf-overlay {
+    background-color: #fff;
+    opacity: 0.7;
+    filter: alpha(opacity=70);
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    position: absolute;
+    z-index: 10;
+  }
+#survey .sq-mgshelf-container .sq-mgshelf-noanswer-container {
+  font-size: 1.4em;
+  width: 300px;
+  margin: auto;
+}
+  #survey .sq-mgshelf-noanswer-container .sq-mgshelf-noanswer {
+    cursor: pointer;
+  }
+    #survey .sq-mgshelf-noanswer-container .sq-mgshelf-noanswer span:first-child {
+      width: 30px;
+      display: inline-block;
+      *display: inline;
+      zoom: 1;
+    }
+
+.detail-modal ul.sq-mgshelf-description {
+  margin: 15px 0 0;
+}
+  .detail-modal ul.sq-mgshelf-description li {
+    list-style-type: none;
+  }
+    .detail-modal ul.sq-mgshelf-description li input[type='number'] {
+      width: 50px;
+    }
+    .detail-modal ul.sq-mgshelf-description li .sq-mgshelf-detail-content-controls {
+      height: 100%;
+      display: inline-block;
+      *display: inline;
+      zoom: 1;
+    }
+      .detail-modal ul.sq-mgshelf-description li .sq-mgshelf-detail-content-controls .fa-plus-square,
+      .detail-modal ul.sq-mgshelf-description li .sq-mgshelf-detail-content-controls .fa-minus-square {
+        top: 3px;
+        position: relative;
+        font-size: 1.4em;
+        color: #f80;
+        cursor: pointer;
+      }
+
+#survey .sq-mgshelf-hidden {
+  display: none;
+}
+#survey .sq-mgshelf-visibility-hidden {
+  visibility: hidden;
+}
+
+/* remove spinner from type="number" */
+input[type='number']::-webkit-inner-spin-button,
+input[type='number']::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+}
+.selected-image {
+  border: 2px solid red;
+  padding: 5px;
+}

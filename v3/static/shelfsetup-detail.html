@@ -1,0 +1,74 @@
+<div class="row show-grid">
+  <div class="col-md-12">
+    <span class="detail-help pull-right" ng-click="help = !help" ng-model="help">
+      <i class="fa fa-question-circle fa-2x"></i>
+    </span>
+    <ul class="detail-instruction" ng-show="help">
+      <li>You can draw rectangle as the click position by clicking then dragging the left mouse button on the image.</li>
+      <li>After the rectangle is drawn, it'll be shown in red color to indentify that this rectangle is not complete yet</li>
+      <li>You can click the rectangle to edit the name, price, and image</li>
+      <li>After adding the item name, price and image, the rectangle will turn to green which indicates it is completed</li>
+      <li>When all the rectangles are in green and you have at least 2 rectangles, the next button will appear and you can proceed</li>
+    </ul>
+  </div>
+</div>
+
+<div class="row show-grid">
+  <div class="col-md-12">
+    <div id="detail">
+      <div class="shelf-image" image-src="{{ image }}" draw-rectangle="" coords="rows" image-offset="imageOffset">
+        <div class="rectangle" ng-repeat="row in rows" ng-style="getSpotStyle(row)" ng-class="{ completed: isCompleted(row) }" ng-click="editSpot($index)" jq-editable="" data-array="rows" data-array-index="$index">
+        </div>
+      </div>
+
+      <div class="custom-dialog-container" ng-show="dialog">
+        <div class="custom-dialog" dialog="" ng-show="dialog">
+          <div class="row">
+            <div class="col-md-12">
+              <form role="form">
+                <div class="form-group">
+                  <div class="custom-thumbnail" ng-style="getThumbnail(row)"></div>
+                </div>
+                <div class="form-group">
+                  <label for="itemName">Item name:</label>
+                  <input type="text" class="form-control" name="itemName" id="itemName" placeholder="Enter the item name" ng-class="{ hasError: hasError && !row.itemName }" ng-model="row.itemName">
+                </div>
+                <div class="form-group">
+                  <label for="itemPrice">Item price:</label>
+                  <input type="number" class="form-control" name="itemPrice" id="itemPrice" placeholder="Enter the item price" ng-class="{ hasError: hasError && !row.itemPrice }" ng-model="row.itemPrice">
+                </div>
+                <div class="form-group">
+                  <label for="itemDesc">Description:</label>
+                  <input type="text" class="form-control" name="itemDesc" id="itemDesc" placeholder="Enter the item description" ng-class="{ hasError: hasError && !row.itemDesc }" ng-model="row.itemDesc">
+                </div>
+                <div class="form-group">
+                  <label for="itemImage">Item image:</label>
+                  <input type="text" class="form-control" name="itemImage" id="itemImage" placeholder="Enter the item image name" ng-class="{ hasError: hasError && !row.itemImage }" ng-model="row.itemImage">
+                </div>
+                <div class="form-group">
+                  <label for="itemWidth">Item width:</label>
+                  <input type="number" class="form-control" name="itemWidth" id="itemWidth" placeholder="Enter the item width (optional)" ng-model="row.itemWidth">
+                </div>
+              </form>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-md-12">
+              <button type="button" ng-click="okDialog()" class="btn btn-lg btn-success pull-right">Ok</button>
+              <button type="button" ng-click="closeDialog()" class="btn btn-lg btn-success pull-right">Cancel</button>
+              <button type="button" ng-click="deleteDialog()" class="btn btn-lg btn-danger pull-right">Delete</button>
+            </div>
+          </div>
+        </div>
+        <div class="custom-dialog-overlay"></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="row">
+  <div class="col-md-12">
+    <button type="button" ng-click="gotoResult()" class="btn btn-lg btn-success pull-right" ng-show="detailCompleted">Next</button>
+  </div>
+</div>

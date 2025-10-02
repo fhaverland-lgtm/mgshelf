@@ -1,0 +1,407 @@
+/* lt ie9 */
+
+/* line 9, ../../app/styles/shelfsetup.scss */
+
+.lt-ie9 .container {
+  max-width: 730px;
+}
+
+/* line 13, ../../app/styles/shelfsetup.scss */
+
+.lt-ie9 .ui-resizable-handle.ui-resizable-se {
+  filter: progid:DXImageTransform.Microsoft.BasicImage(rotation=0);
+}
+
+/* line 16, ../../app/styles/shelfsetup.scss */
+
+.lt-ie9 .ui-resizable-handle.ui-resizable-sw {
+  filter: progid:DXImageTransform.Microsoft.BasicImage(rotation=1);
+}
+
+/* line 19, ../../app/styles/shelfsetup.scss */
+
+.lt-ie9 .ui-resizable-handle.ui-resizable-nw {
+  filter: progid:DXImageTransform.Microsoft.BasicImage(rotation=2);
+}
+
+/* line 22, ../../app/styles/shelfsetup.scss */
+
+.lt-ie9 .ui-resizable-handle.ui-resizable-ne {
+  filter: progid:DXImageTransform.Microsoft.BasicImage(rotation=3);
+}
+
+/* line 25, ../../app/styles/shelfsetup.scss */
+
+.lt-ie9 .custom-dialog .custom-thumbnail {
+  display: none;
+}
+
+/* lt ie9 */
+
+/* line 31, ../../app/styles/shelfsetup.scss */
+
+.browsehappy {
+  margin: 0.2em 0;
+  background: #ccc;
+  color: #000;
+  padding: 0.2em 0;
+}
+
+/* Space out content a bit */
+
+/* line 39, ../../app/styles/shelfsetup.scss */
+
+body {
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+/* Everything but the jumbotron gets side spacing for mobile first views */
+
+/* line 47, ../../app/styles/shelfsetup.scss */
+
+.header,
+.marketing,
+.footer {
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+/* Custom page header */
+
+/* line 53, ../../app/styles/shelfsetup.scss */
+
+.header {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+/* Make the masthead heading the same height as the navigation */
+
+/* line 58, ../../app/styles/shelfsetup.scss */
+
+.header h3 {
+  margin-top: 0;
+  margin-bottom: 0;
+  line-height: 40px;
+  padding-bottom: 19px;
+}
+
+/* Custom page footer */
+
+/* line 66, ../../app/styles/shelfsetup.scss */
+
+.footer {
+  padding-top: 19px;
+  color: #777;
+  border-top: 1px solid #e5e5e5;
+}
+
+/* line 72, ../../app/styles/shelfsetup.scss */
+
+.container-narrow > hr {
+  margin: 30px 0;
+}
+
+/* Main marketing message and sign up button */
+
+/* line 77, ../../app/styles/shelfsetup.scss */
+
+.jumbotron {
+  text-align: center;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+/* line 82, ../../app/styles/shelfsetup.scss */
+
+.jumbotron .btn {
+  font-size: 21px;
+  padding: 14px 24px;
+}
+
+/* Supporting marketing content */
+
+/* line 88, ../../app/styles/shelfsetup.scss */
+
+.marketing {
+  margin: 40px 0;
+}
+
+/* line 92, ../../app/styles/shelfsetup.scss */
+
+.marketing p + h4 {
+  margin-top: 28px;
+}
+
+/* Responsive: Portrait tablets and up */
+
+@media screen and (min-width: 768px) {
+  /* line 98, ../../app/styles/shelfsetup.scss */
+
+  .container {
+    max-width: 730px;
+  }
+
+  /* Remove the padding we set earlier */
+
+  /* line 105, ../../app/styles/shelfsetup.scss */
+
+  .header,
+  .marketing,
+  .footer {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  /* Space out the masthead */
+
+  /* line 110, ../../app/styles/shelfsetup.scss */
+
+  .header {
+    margin-bottom: 30px;
+  }
+
+  /* Remove the bottom border on the jumbotron for visual effect */
+
+  /* line 114, ../../app/styles/shelfsetup.scss */
+
+  .jumbotron {
+    border-bottom: 0;
+  }
+}
+
+/* custom */
+
+/* line 123, ../../app/styles/shelfsetup.scss */
+
+.show-grid {
+  margin-bottom: 15px;
+}
+
+/* line 127, ../../app/styles/shelfsetup.scss */
+
+.btn.pull-right {
+  margin-left: 15px;
+}
+
+/* line 132, ../../app/styles/shelfsetup.scss */
+
+input[type='number']::-webkit-inner-spin-button,
+input[type='number']::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+}
+
+/* line 140, ../../app/styles/shelfsetup.scss */
+
+.hasError,
+input.ng-dirty.ng-invalid,
+textarea.ng-dirty.ng-invalid {
+  border-color: #b94a48;
+}
+
+/* line 146, ../../app/styles/shelfsetup.scss */
+
+.hasError:focus,
+input.ng-dirty.ng-invalid:focus,
+textarea.ng-dirty.ng-invalid:focus {
+  border-color: #b94a48;
+  -webkit-box-shadow: #d59392 0 0 6px, rgba(0, 0, 0, 0.075) 0 1px 1px inset;
+  box-shadow: #d59392 0 0 6px, rgba(0, 0, 0, 0.075) 0 1px 1px inset;
+}
+
+/* line 151, ../../app/styles/shelfsetup.scss */
+
+.detail-help {
+  cursor: pointer;
+}
+
+/* line 154, ../../app/styles/shelfsetup.scss */
+
+.detail-help .fa {
+  color: #428bca;
+}
+
+/* line 157, ../../app/styles/shelfsetup.scss */
+
+.detail-instruction {
+  padding-right: 50px;
+}
+
+/* find-cord directive css */
+
+/* line 162, ../../app/styles/shelfsetup.scss */
+
+.find-coord {
+  border: 1px solid #ccc;
+  position: relative;
+}
+
+/* line 166, ../../app/styles/shelfsetup.scss */
+
+.find-coord .find-coord-image {
+  width: 100%;
+  z-index: 9;
+}
+
+/* line 170, ../../app/styles/shelfsetup.scss */
+
+.find-coord-overlay {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  /* IE8/IE9 needs a background */
+  background: url(FFFFFF-0.png);
+  cursor: crosshair;
+  z-index: 10;
+}
+
+/* line 178, ../../app/styles/shelfsetup.scss */
+
+.find-coord .find-coord-spot,
+.find-coord .find-coord-helper {
+  background-color: #fff;
+  filter: progid:DXImageTransform.Microsoft.Alpha(Opacity=50);
+  opacity: 0.5;
+  position: absolute;
+  z-index: 11;
+}
+
+/* line 184, ../../app/styles/shelfsetup.scss */
+
+.find-coord .find-coord-spot {
+  cursor: pointer;
+}
+
+/* line 187, ../../app/styles/shelfsetup.scss */
+
+.find-coord .find-coord-helper {
+  cursor: crosshair;
+}
+
+/* line 191, ../../app/styles/shelfsetup.scss */
+
+.rectangle {
+  background-color: #f33;
+  filter: progid:DXImageTransform.Microsoft.Alpha(Opacity=50);
+  opacity: 0.5;
+  position: absolute;
+  cursor: pointer;
+}
+
+/* line 197, ../../app/styles/shelfsetup.scss */
+
+.rectangle.completed {
+  background-color: #3f3;
+}
+
+/* line 201, ../../app/styles/shelfsetup.scss */
+
+.custom-dialog {
+  overflow: auto;
+  padding: 20px;
+  background: #fff;
+  width: 500px;
+  top: 10%;
+  border-radius: 4px;
+  -webkit-box-shadow: 0px 0px 10px 0px black;
+  box-shadow: 0px 0px 10px 0px black;
+  position: fixed;
+  z-index: 1001;
+}
+
+/* line 212, ../../app/styles/shelfsetup.scss */
+
+.custom-dialog-overlay {
+  filter: progid:DXImageTransform.Microsoft.Alpha(Opacity=70);
+  opacity: 0.7;
+  background: #333;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  position: fixed;
+  z-index: 1000;
+}
+
+/* line 222, ../../app/styles/shelfsetup.scss */
+
+.custom-dialog .custom-thumbnail {
+  margin: auto;
+}
+
+/* line 226, ../../app/styles/shelfsetup.scss */
+
+.ui-resizable-handle.ui-resizable-se {
+  right: 0;
+  bottom: 0;
+  -webkit-transform: rotate(0deg);
+  -ms-transform: rotate(0deg);
+  -o-transform: rotate(0deg);
+  transform: rotate(0deg);
+}
+
+/* line 232, ../../app/styles/shelfsetup.scss */
+
+.ui-resizable-handle.ui-resizable-sw {
+  left: 0;
+  bottom: 0;
+  -webkit-transform: rotate(90deg);
+  -ms-transform: rotate(90deg);
+  -o-transform: rotate(90deg);
+  transform: rotate(90deg);
+}
+
+/* line 237, ../../app/styles/shelfsetup.scss */
+
+.ui-resizable-handle.ui-resizable-nw {
+  left: 0;
+  top: 0;
+  -webkit-transform: rotate(180deg);
+  -ms-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  transform: rotate(180deg);
+}
+
+/* line 242, ../../app/styles/shelfsetup.scss */
+
+.ui-resizable-handle.ui-resizable-ne {
+  right: 0;
+  top: 0;
+  -webkit-transform: rotate(270deg);
+  -ms-transform: rotate(270deg);
+  -o-transform: rotate(270deg);
+  transform: rotate(270deg);
+}
+
+/* line 248, ../../app/styles/shelfsetup.scss */
+
+#copy-clipboard-btn.btn-success {
+  color: #ffffff;
+  background-color: #5cb85c;
+  border-color: #4cae4c;
+}
+
+/* line 259, ../../app/styles/shelfsetup.scss */
+
+#copy-clipboard-btn.btn-success:hover,
+#copy-clipboard-btn.btn-success:focus,
+#copy-clipboard-btn.btn-success:active,
+#copy-clipboard-btn.btn-success.active,
+#copy-clipboard-btn.btn-success.zeroclipboard-is-hover,
+#copy-clipboard-btn.btn-success.zeroclipboard-is-active {
+  color: #ffffff;
+  background-color: #47a447;
+  border-color: #398439;
+}
+
+/* line 267, ../../app/styles/shelfsetup.scss */
+
+#copy-clipboard-btn.btn-success:active,
+#copy-clipboard-btn.btn-success.active,
+#copy-clipboard-btn.btn-success.zeroclipboard-is-active {
+  background-image: none;
+  outline: 0;
+  -webkit-box-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+  box-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+}

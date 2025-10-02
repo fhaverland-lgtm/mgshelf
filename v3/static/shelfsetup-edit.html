@@ -1,0 +1,75 @@
+<form role="form" name="editForm">
+    <div class="form-group" ng-class="{ 'has-error': hasError && !row.itemThumbnail }">
+        <label for="itemThumbnail">Thumbnail path</label>
+        <input type="text" class="form-control" name="itemThumbnail" id="itemThumbnail" placeholder="Enter thumbnail path" required
+            ng-model="row.itemThumbnail"/>
+    </div>
+    <div class="form-group" ng-class="{ 'has-error': hasError && !row.itemImage }">
+        <label for="itemImage">Full image path</label>
+        <input type="text" class="form-control" name="itemImage" id="itemImage" placeholder="Enter full image path" required
+            ng-model="row.itemImage"/>
+    </div>
+    <div class="form-group" ng-class="{ 'has-error': hasError && !row.itemName }">
+        <label for="itemName">Item name</label>
+        <input type="text" class="form-control" name="itemName" id="itemName" placeholder="Enter item name" required
+            ng-model="row.itemName"/>
+    </div>
+    <div class="form-group" ng-class="{ 'has-error': hasError && !row.itemPrice }">
+        <label for="itemPrice">Item price</label>
+        <input type="number" class="form-control" name="itemPrice" id="itemPrice" placeholder="Enter item price" required
+            ng-pattern="pricePattern"
+            ng-model="row.itemPrice"/>
+    </div>
+    <div class="form-group" ng-class="{ 'has-error': hasError && !row.itemDesc }">
+         <label for="itemDesc">Item desc</label>
+        <input type="text" class="form-control" name="itemDesc" id="itemDesc" placeholder="Enter item desc" required
+            ng-model="row.itemDesc"/>
+    </div>
+    <div class="form-group" ng-class="{ 'has-error': hasError && !row.itemRack }">
+        <label for="itemRack">Rack number</label>
+        <input type="number" class="form-control" name="itemRack" id="itemRack" placeholder="Enter item zoom level" required
+            ng-model="row.itemRack"/>
+    </div>
+    <div class="form-group" ng-class="{ 'has-error': hasError && !row.itemZoom }">
+        <label for="itemZoom">Zoom level</label>
+        <input type="number" class="form-control" name="itemZoom" id="itemZoom" placeholder="Enter item zoom level" required
+            ng-model="row.itemZoom"/>
+    </div>
+    <!--
+    <div class="form-group" ng-class="{ 'has-error': hasError && !itemRack }">
+        <label for="itemRack">Rack number</label>
+        <input type="number" class="form-control" name="itemRack" id="itemRack" placeholder="Enter the rack number" required
+            ng-model="itemRack"/>
+    </div>
+    <div class="form-group" ng-class="{ 'has-error': hasError && !itemWidth }">
+        <label for="itemWidth">Width</label>
+        <input type="number" class="form-control" name="itemWidth" id="itemWidth" placeholder="Enter item width" required
+            ng-model="itemWidth"/>
+    </div>
+    <div class="form-group" ng-class="{ 'has-error': hasError && !itemHeight }">
+        <label for="itemHeight">Height</label>
+        <input type="number" class="form-control" name="itemHeight" id="itemHeight" placeholder="Enter item height" required
+            ng-model="itemHeight"/>
+    </div>
+    <div class="form-group" ng-class="{ 'has-error': hasError && !itemTop }">
+        <label for="itemTop">Top</label>
+        <input type="number" class="form-control" name="itemTop" id="itemTop" placeholder="Enter item top" required
+            ng-model="itemTop"/>
+    </div>
+    <div class="form-group" ng-class="{ 'has-error': hasError && !itemLeft }">
+        <label for="itemLeft">Left</label>
+        <input type="number" class="form-control" name="itemLeft" id="itemLeft" placeholder="Enter item left" required
+            ng-model="itemLeft"/>
+    </div>
+    -->
+</form>
+
+<div class="row">
+    <div class="col-md-12">
+        <div class="pull-right">
+            <button type="button" class="btn btn-lg btn-default" ng-click="cancelItem()">Back</button>
+            <button type="button" class="btn btn-lg btn-default" ng-if="edit" ng-click="updateItem(row)">Update</button>
+            <button type="button" class="btn btn-lg btn-default" ng-if="!edit" ng-click="verifyItem(row)">Add</button>
+        </div>
+    </div>
+</div>

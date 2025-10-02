@@ -1,0 +1,194 @@
+<div class="row">
+  <div class="col-md-12">
+    <h2>Please enter the following required information</h2>
+  </div>
+</div>
+
+<div class="row">
+  <div class="col-md-12">
+    <form role="form" name="setupForm">
+      <div class="form-group">
+        <div class="row">
+          <div class="col-md-12"><h3>Question related setup</h3></div>
+        </div>
+      </div>
+
+      <div class="form-group">
+          <label for="projectUrl">Project URL:</label>
+          <input type="text" class="form-control" name="projectUrl" id="projectUrl" placeholder="Enter the project URL (e.g. http://v2.decipherinc.com/survey/selfserve/xxx/yyyyyy)" required="" ng-class="{ 'hasError': question.hasError && !question.projectUrl }" ng-focus="prefillUrl()" ng-model="question.projectUrl">
+      </div>
+
+      <div class="form-group">
+        <div class="row">
+          <div class="col-md-4">
+            <label for="label">Question label:</label>
+            <input type="text" class="form-control" name="label" id="label" placeholder="Enter the question label" required="" ng-class="{ 'hasError': question.hasError && !question.label }" ng-model="question.label">
+          </div>
+        </div>
+      </div>
+
+      <div class="form-group">
+          <label for="title">Question title:</label>
+          <textarea class="form-control" rows="2" name="title" id="title" required="" placeholder="Enter the question title" ng-class="{ 'hasError': question.hasError && !question.title }" ng-model="question.title"></textarea>
+      </div>
+
+      <div class="form-group">
+          <label for="instruction">Instruction:</label>
+          <textarea class="form-control" rows="2" name="instruction" id="instruction" placeholder="Enter the question instruction" ng-model="question.instruction"></textarea>
+      </div>
+
+      <div class="form-group">
+        <div class="row">
+          <div class="col-md-12"><h3>Shelf options</h3></div>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <div class="row">
+          <div class="col-md-4">
+            <label for="shelfImage">Shelf image:</label>
+            <input type="text" class="form-control" name="shelfImage" id="shelfImage" placeholder="Enter the path of the shelf image" required="" ng-class="{ 'hasError': attrs.hasError && !attrs.shelfImage }" ng-model="attrs.shelfImage">
+          </div>
+          <div class="col-md-4">
+            <label for="shelfWidth">Shelf width:</label>
+            <input type="number" class="form-control" name="shelfWidth" id="shelfWidth" placeholder="Enter the width of the shelf" required="" ng-class="{ 'hasError': attrs.hasError && !attrs.shelfWidth }" ng-model="attrs.shelfWidth">
+          </div>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <div class="row">
+          <div class="col-md-4">
+            <label for="currencySign">Currency Sign:</label>
+            <input type="text" class="form-control" name="currencySign" id="currencySign" placeholder="Enter the currency sign" required="" ng-class="{ 'hasError': attrs.hasError && !attrs.currencySign }" ng-model="attrs.currencySign">
+          </div>
+          <div class="col-md-4">
+            <label for="currencyPosition">Currency Position:</label>
+            <select class="form-control" name="currencyPosition" id="currencyPosition" required="" ng-class="{ 'hasError': attrs.hasError && !attrs.currencyPosition }" ng-model="attrs.currencyPosition" ng-options="p.name for p in pos">
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <div class="row">
+          <div class="col-md-5">
+            <label for="findability">Findability:</label>
+          </div>
+          <div class="col-md-2">
+            <input type="checkbox" name="findability" id="findability" ng-model="attrs.findability">
+          </div>
+        </div>
+      </div>
+
+      <div class="form-group" ng-show="attrs.findability">
+        <div class="row">
+          <div class="col-md-4">
+            <label for="delay">Delay:</label>
+            <input type="number" class="form-control" name="delay" id="delay" placeholder="Enter the delay in second" required="" ng-class="{ 'hasError': attrs.hasError && attrs.findability && !attrs.delay }" ng-model="attrs.delay">
+          </div>
+        </div>
+      </div>
+
+      <div class="form-group" ng-show="!attrs.findability">
+        <div class="row">
+          <div class="col-md-5">
+            <label for="popupShowName">Show name in popup dialog:</label>
+          </div>
+          <div class="col-md-3">
+            <input type="checkbox" name="popupShowName" id="popupShowName" ng-model="attrs.popupShowName">
+          </div>
+        </div>
+      </div>
+
+      <div class="form-group" ng-show="!attrs.findability">
+        <div class="row">
+          <div class="col-md-5">
+            <label for="popupShowPrice">Show price in popup dialog:</label>
+          </div>
+          <div class="col-md-3">
+            <input type="checkbox" name="popupShowPrice" id="popupShowPrice" ng-model="attrs.popupShowPrice">
+          </div>
+        </div>
+      </div>
+
+      <div class="form-group" ng-show="!attrs.findability">
+        <div class="row">
+          <div class="col-md-5">
+            <label for="popupShowQuantity">Show quantity in popup dialog:</label>
+          </div>
+          <div class="col-md-3">
+            <input type="checkbox" name="popupShowQuantity" id="popupShowQuantity" ng-model="attrs.popupShowQuantity">
+          </div>
+        </div>
+      </div>
+
+      <div class="form-group" ng-show="!attrs.findability">
+        <div class="row">
+          <div class="col-md-5">
+            <label for="popupShowSubtotal">Show subtotal in popup dialog:</label>
+          </div>
+          <div class="col-md-3">
+            <input type="checkbox" name="popupShowSubtotal" id="popupShowSubtotal" ng-model="attrs.popupShowSubtotal">
+          </div>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <div class="row">
+          <div class="col-md-12"><h3>Translatable text</h3></div>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <div class="row">
+          <div class="col-md-4">
+            <label for="nameText">Name text:</label>
+            <input type="text" class="form-control" name="nameText" id="nameText" placeholder="Enter the name text" required="" ng-model="translatable.nameText">
+          </div>
+          <div class="col-md-4">
+            <label for="priceText">Price text:</label>
+            <input type="text" class="form-control" name="priceText" id="priceText" placeholder="Enter the price text" required="" ng-model="translatable.priceText">
+          </div>
+          <div class="col-md-4">
+            <label for="quantityText">Quantity text:</label>
+            <input type="text" class="form-control" name="quantityText" id="quantityText" placeholder="Enter the quantity text" required="" ng-model="translatable.quantityText">
+          </div>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <div class="row">
+          <div class="col-md-4">
+            <label for="subtotalText">Subtotal text:</label>
+            <input type="text" class="form-control" name="subtotalText" id="subtotalText" placeholder="Enter the subtotal text" required="" ng-model="translatable.subtotalText">
+          </div>
+          <div class="col-md-4">
+            <label for="purchaseText">Purchase text:</label>
+            <input type="text" class="form-control" name="purchaseText" id="purchaseText" placeholder="Enter the purchase text" required="" ng-model="translatable.purchaseText">
+          </div>
+          <div class="col-md-4">
+            <label for="cancelText">Cancel text:</label>
+            <input type="text" class="form-control" name="cancelText" id="cancelText" placeholder="Enter the cancel text" required="" ng-model="translatable.cancelText">
+          </div>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <div class="row">
+          <div class="col-md-12">
+            <label for="completedText">Completed text:</label>
+            <input type="text" class="form-control" name="completedText" id="completedText" placeholder="Enter the completed text" required="" ng-model="translatable.completedText">
+          </div>
+        </div>
+      </div>
+
+    </form>
+  </div>
+</div>
+
+<div class="row">
+  <div class="col-md-12">
+    <button type="button" ng-click="gotoDetail()" class="btn btn-lg btn-success pull-right">Next</button>
+  </div>
+</div>

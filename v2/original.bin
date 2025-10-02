@@ -1,0 +1,382 @@
+(dp1
+S'P1,r3,cdata'
+p2
+S'Lurpak Unsalted'
+p3
+sS'F1,r17,cdata'
+p4
+S'Utterly Butterly'
+p5
+sS'P1,r14,cdata'
+p6
+S'Flora Buttery'
+p7
+sS'F1,r28,cdata'
+p8
+S'Flora Light'
+p9
+sS'P1,r8,cdata'
+p10
+S'Flora pro-active Light'
+p11
+sS'P1,r7,cdata'
+p12
+S'Flora pro-active Olive'
+p13
+sS'P1,r10,cdata'
+p14
+S'Lurpak Slightly Salted'
+p15
+sS'P1,r5,cdata'
+p16
+S'Clover 250g'
+p17
+sS'P1,r34,cdata'
+p18
+S'Tesco Sunflower Spread Light'
+p19
+sS'P1,comment'
+p20
+S'\n    <ul>\n      <li>If you would like to see a close-up of a product, click on the product.\n      <li>If you would like to purchase a product, click on the product and select "Purchase" at the bottom of the close-up image. A "shopping cart" icon will appear on the product to confirm that you have purchased it successfully.\n      <li>To change your mind about purchasing a product, click on the "shopping cart" icon then click on the "remove" icon. The "shopping cart" image will disappear from the product to confirm that you have removed it successfully.\n      <li>Please do not use the buttons on the top of your browser window to navigate through the shelves. To progress through the shopping trip, click the "next" button on the bottom of your screen.\n      <li>Please be sure to view the entire shelf before proceeding. You may need to scroll over/down to do so.\n    </ul>\n  '
+p21
+sS'F1,r1,cdata'
+p22
+S'Anchor - Lighter Spreadable 750g'
+p23
+sS'F1,completedText,cdata'
+p24
+S"Please click the 'Continue' button to proceed"
+p25
+sS'P1,r1,cdata'
+p26
+S'Anchor - Lighter Spreadable 750g'
+p27
+sS'F1,r14,cdata'
+p28
+S'Flora Buttery'
+p29
+sS'P1,subtotalText,cdata'
+p30
+S'Subtotal'
+p31
+sS'P1,r24,cdata'
+p32
+S'Lurpak Lightest'
+p33
+sS'F1,r21,cdata'
+p34
+S'Flora Lighter than Light'
+p35
+sS'F1,r22,cdata'
+p36
+S'Countrylife 750g'
+p37
+sS'F1,r24,cdata'
+p38
+S'Lurpak Lightest'
+p39
+sS'P1,r35,cdata'
+p40
+S'Flora Original'
+p41
+sS'F1,cancelText,cdata'
+p42
+S'Back'
+p43
+sS'P1,c3,cdata'
+p44
+S'Time opened'
+p45
+sS'P1,r29,cdata'
+p46
+S'Countrylife'
+p47
+sS'F1,r19,cdata'
+p48
+S'Flora Original'
+p49
+sS'F1,r6,cdata'
+p50
+S'Benecol Light'
+p51
+sS'F1,r23,cdata'
+p52
+S'Lurpak with Olive Oil'
+p53
+sS'P1,r13,cdata'
+p54
+S'Tesco Low Fat - Cholesterol Reducing Spread'
+p55
+sS'F1_intro,cdata'
+p56
+S'Next, you are going to see the display of SPREADS products again. When you see the display, please find <span style=\'color: blue;\'>FLORA LIGHT</span>.\n<br><br>\nWhen you find this product, please use your mouse and click on the center of the product to continue.\n<br><br>\nWhen you are ready, click "continue" to begin.'
+p57
+sS'F1,r20,cdata'
+p58
+S'Flora Light'
+p59
+sS'P1,r6,cdata'
+p60
+S'Benecol Light'
+p61
+sS'F1,r29,cdata'
+p62
+S'Countrylife'
+p63
+sS'F1,r13,cdata'
+p64
+S'Tesco Low Fat - Cholesterol Reducing Spread'
+p65
+sS'P1,r11,cdata'
+p66
+S'Lurpak Slightly Salted Lighter'
+p67
+sS'F1,c3,cdata'
+p68
+S'Time opened'
+p69
+sS'F1,r31,cdata'
+p70
+S'Butterpak'
+p71
+sS'F1,r16,cdata'
+p72
+S'Bertolli Light'
+p73
+sS'F1,title'
+p74
+S"Again, you are looking for <span style='color: blue;'>FLORA LIGHT</span>."
+p75
+sS'P1,r16,cdata'
+p76
+S'Bertolli Light'
+p77
+sS'F1,r26,cdata'
+p78
+S'Tesco Olive Spread'
+p79
+sS'F1,r7,cdata'
+p80
+S'Flora pro-active Olive'
+p81
+sS'F1,r8,cdata'
+p82
+S'Flora pro-active Light'
+p83
+sS'F1,r30,cdata'
+p84
+S'Stork'
+p85
+sS'P1,r9,cdata'
+p86
+S'Anchor - Lighter Spreadable 500g'
+p87
+sS'P1,r19,cdata'
+p88
+S'Flora Original'
+p89
+sS'F1,r33,cdata'
+p90
+S'Tesco Sunflower Spread'
+p91
+sS'P1,r28,cdata'
+p92
+S'Flora Light'
+p93
+sS'F1,subtotalText,cdata'
+p94
+S'Subtotal'
+p95
+sS'P1,r32,cdata'
+p96
+S"I can't believe it's not butter"
+p97
+sS'F1,quantityText,cdata'
+p98
+S'Quantity'
+p99
+sS'general,name'
+p100
+S'Shopping Cart Shelf Demo'
+p101
+sS'P1,r2,cdata'
+p102
+S'Lurpak Slightly Salted Organic'
+p103
+sS'P1,r26,cdata'
+p104
+S'Tesco Olive Spread'
+p105
+sS'F1,r18,cdata'
+p106
+S'Flora Cuisine'
+p107
+sS'F1,r27,cdata'
+p108
+S'Yum Olive Spread'
+p109
+sS'F1,c2,cdata'
+p110
+S'Order of click'
+p111
+sS'P1,r21,cdata'
+p112
+S'Flora Lighter than Light'
+p113
+sS'P1,r17,cdata'
+p114
+S'Utterly Butterly'
+p115
+sS'F1,r4,cdata'
+p116
+S'Clover Lighter'
+p117
+sS'P1,r15,cdata'
+p118
+S'Bertolli'
+p119
+sS'P1,r22,cdata'
+p120
+S'Countrylife 750g'
+p121
+sS'P1,c1,cdata'
+p122
+S'Quantity'
+p123
+sS'F1,c1,cdata'
+p124
+S'Quantity'
+p125
+sS'P1,r31,cdata'
+p126
+S'Butterpak'
+p127
+sS'P1,title'
+p128
+S'Assume for a moment that you have come to the store to shop for SPREADS products. Please select the products that you wish to purchase by clicking on the individual products on the shelf. You may purchase as many or as few products as you like.'
+p129
+sS'P1,purchaseText,cdata'
+p130
+S'Purchase'
+p131
+sS'P1,quantityText,cdata'
+p132
+S'Quantity'
+p133
+sS'F1,priceText,cdata'
+p134
+S'Price'
+p135
+sS'P1,completedText,cdata'
+p136
+S"Please click the 'Continue' button to proceed"
+p137
+sS'F1,r11,cdata'
+p138
+S'Lurpak Slightly Salted Lighter'
+p139
+sS'F1,r3,cdata'
+p140
+S'Lurpak Unsalted'
+p141
+sS'P1,priceText,cdata'
+p142
+S'Price'
+p143
+sS'P1,r33,cdata'
+p144
+S'Tesco Sunflower Spread'
+p145
+sS'P1,r27,cdata'
+p146
+S'Yum Olive Spread'
+p147
+sS'F1,r34,cdata'
+p148
+S'Tesco Sunflower Spread Light'
+p149
+sS'F1,r32,cdata'
+p150
+S"I can't believe it's not butter"
+p151
+sS'P1,nameText,cdata'
+p152
+S'Name'
+p153
+sS'P1,r4,cdata'
+p154
+S'Clover Lighter'
+p155
+sS'P1,r25,cdata'
+p156
+S"I can't believe it's not Butter"
+p157
+sS'F1,nameText,cdata'
+p158
+S'Name'
+p159
+sS'P1,cancelText,cdata'
+p160
+S'Back'
+p161
+sS'F1,r5,cdata'
+p162
+S'Clover 250g'
+p163
+sS'F1,r9,cdata'
+p164
+S'Anchor - Lighter Spreadable 500g'
+p165
+sS'P1,c2,cdata'
+p166
+S'Order of click'
+p167
+sS'F1,r12,cdata'
+p168
+S'Clover 500g'
+p169
+sS'P1,r30,cdata'
+p170
+S'Stork'
+p171
+sS'P1,r18,cdata'
+p172
+S'Flora Cuisine'
+p173
+sS'F1,r10,cdata'
+p174
+S'Lurpak Slightly Salted'
+p175
+sS'F1,r2,cdata'
+p176
+S'Lurpak Slightly Salted Organic'
+p177
+sS'F1,purchaseText,cdata'
+p178
+S'Purchase'
+p179
+sS'F1,r35,cdata'
+p180
+S'Flora Original'
+p181
+sS'F1,r25,cdata'
+p182
+S"I can't believe it's not Butter"
+p183
+sS'F1,r15,cdata'
+p184
+S'Bertolli'
+p185
+sS'P1,r12,cdata'
+p186
+S'Clover 500g'
+p187
+sS'P1,r23,cdata'
+p188
+S'Lurpak with Olive Oil'
+p189
+sS'P1,r20,cdata'
+p190
+S'Flora Light'
+p191
+s.

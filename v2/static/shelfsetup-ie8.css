@@ -1,0 +1,33 @@
+.container {
+    max-width: 730px;
+}
+
+/* Remove the padding we set earlier */
+.header,
+.marketing,
+.footer {
+    padding-left: 0;
+    padding-right: 0;
+}
+/* Space out the masthead */
+.header {
+    margin-bottom: 30px;
+}
+/* Remove the bottom border on the jumbotron for visual effect */
+.jumbotron {
+    border-bottom: 0;
+}
+
+
+.ui-resizable-handle.ui-resizable-se {
+  filter: progid:DXImageTransform.Microsoft.BasicImage(rotation=0);
+}
+.ui-resizable-handle.ui-resizable-sw {
+  filter: progid:DXImageTransform.Microsoft.BasicImage(rotation=1);
+}
+.ui-resizable-handle.ui-resizable-nw {
+  filter: progid:DXImageTransform.Microsoft.BasicImage(rotation=2);
+}
+.ui-resizable-handle.ui-resizable-ne {
+  filter: progid:DXImageTransform.Microsoft.BasicImage(rotation=3);
+}

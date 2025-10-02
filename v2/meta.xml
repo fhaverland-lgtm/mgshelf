@@ -1,0 +1,24 @@
+<meta>
+    <title>Shelf Shopping Cart (Bilendi)</title>
+    <description><![CDATA[
+        <a class="element-description-link fa-icon-book" href="" target="_blank" jstcache="0"> <span class="learnMore" jstcache="0">Learn More</span></a>
+        <h3>Shelf Shopping Cart</h3>
+        <p style="color: red">This is in beta.  Please only use if you have been shown how to use this element.</p>
+    ]]></description>
+    <scope>number</scope>
+    <builder>pan</builder>
+    <supports>noanswer</supports>
+    <conflicts>open</conflicts>
+    <modifies>controls</modifies>
+    <compat>117</compat>
+    <owner>amahmud@focusvision.com</owner>
+    <state>live</state>
+    <count name="col">3</count>
+    <count name="row">2+</count>
+    <rename name="row">Items</rename>
+    <!-- Reporting -->
+    <chart>Shelf Shopping Cart Chart</chart>
+	<device name='desktop' compat='optimized'/>
+	<device name='tablet' compat='compatible'/>
+	<device name='smartphone' compat='compatible'/>
+</meta>

@@ -1,0 +1,238 @@
+<styles>
+  <stylevar name="mgshelf:shelf_image" title="Shelf image" type="string" desc="Enter the path of the shelf image"></stylevar>
+  <stylevar name="mgshelf:shelf_width" title="Shelf width" type="int" desc="Enter the width of the shelf">880</stylevar>
+  <stylevar name="mgshelf:shelf_height" title="Shelf heights" type="int" desc="Enter the height of the shelf" where="none">600</stylevar>
+  <stylevar name="mgshelf:currency_sign" title="Currency" type="string" desc="Enter the currency for the shopping cart">$</stylevar>
+  <stylevar name="mgshelf:currency_position" title="Currency position" type="enum" values="Before=before,After=after" desc="Select the position where the currency appear (before/after the price value)">before</stylevar>
+  <stylevar name="mgshelf:delay" title="Delay" type="int" desc="Enter the delay in seconds before showing the shelf">0</stylevar>
+  <stylevar name="mgshelf:findability" title="Findability" type="bool" desc="Make this style as findability">0</stylevar>
+  <stylevar name="mgshelf:popup_show_name" title="Show name in popup dialog" type="bool" desc="If checked, show item name when zoomed">1</stylevar>
+  <stylevar name="mgshelf:popup_show_price" title="Show price in popup dialog" type="bool" desc="If checked, show item price when zoomed">1</stylevar>
+  <stylevar name="mgshelf:popup_show_quantity" title="Show quantity in popup dialog" type="bool" desc="If checked, show item quantity when zoomed">1</stylevar>
+  <stylevar name="mgshelf:popup_show_subtotal" title="Show subtotal in popup dialog" type="bool" desc="If checked, show item subtotal when zoomed">1</stylevar>
+
+  <stylevar name="mgshelf:disable_magnifier" title="Disable magnifier" type="bool" desc="If checked, disable the magnifying effect on the image">1</stylevar>
+
+  <stylevar name="mgshelf:name_text" title="Name text" type="string" desc="Enter the string that appears before the item name">Name:</stylevar>
+  <stylevar name="mgshelf:price_text" title="Price text" type="string" desc="Enter the string that appears before the item price">Price:</stylevar>
+  <stylevar name="mgshelf:quantity_text" title="Quantity text" type="string" desc="Enter the string that appears before the item quantity">Quantity:</stylevar>
+  <stylevar name="mgshelf:subtotal_text" title="Subtotal text" type="string" desc="Enter the string that appears before the item subtotal">Subtotal:</stylevar>
+  <stylevar name="mgshelf:purchase_text" title="Purchase text" type="string" desc="Enter the string for purchase button">Purchase</stylevar>
+  <stylevar name="mgshelf:cancel_text" title="Cancel text" type="string" desc="Enter the string for cancel button">Back</stylevar>
+  <stylevar name="mgshelf:completed_text" title="Completed text" type="string" desc="Enter the instruction text when the respondent completed the findability exercise.">Please click the 'Continue' button to proceed</stylevar>
+  <stylevar name="mgshelf:disabledRows" title="All disabled rows" desc="A list of co-ordinates for all disabled rows which should show a red filter. Used for tranferring" type="string"></stylevar>
+  <stylevar name="mgshelf:disableRowOnPurchase" title="Disable Item on Purchase" desc="Once an item has been added to cart, disable it so it cannot be selected again." type="bool">1</stylevar>
+  <stylevar name="mgshelf:minSelections" title="Minimum Item Selections" type="int" desc="The minimum number of items needed to be purchased">0</stylevar>
+  <stylevar name="mgshelf:maxSelections" title="Maximum Item Selections" type="int" desc="The maximum number of items that can be purchased">0</stylevar>
+  <!-- row attributes -->
+  <stylevar name="mgshelf:image" title="Item image" type="string" tag="row" desc="Enter the path of the image. Multiple images can be added by comma separating the paths." where="none"></stylevar>
+  <stylevar name="mgshelf:images" title="Item images" type="string" tag="row" desc="Enter the path of the images" where="none"></stylevar>
+  <stylevar name="mgshelf:width" title="Item width" type="int" tag="row" desc="Enter the width of the image" where="none">300</stylevar>
+  <stylevar name="mgshelf:coord" title="Item coord" type="string" tag="row" desc="Comma-separated coordinates of the item (row) e.g. 10,10,20,20 (left,top,right,bottom)" where="none"></stylevar>
+  <stylevar name="mgshelf:price" title="Item price" type="string" tag="row" desc="Price of the item (row)" where="none">0</stylevar>
+  <stylevar name="mgshelf:disable" title="Disable Item" type="bool" tag="row" desc="Disable the item, which will make it unclickable and add a red filter">0</stylevar>
+
+  <!-- CSS attributes -->
+
+  <include href="font-awesome-4.0.0.css"/>
+  <include href="bootstrap.css"/>
+  <include href="ng-magnify.css"/>
+  <include href="mgshelf.css"/>
+  <include href="/s/support/angular/angular-1.1.5.min.js"/>
+  <include href="ui-bootstrap-custom-0.9.0.js"/>
+  <include href="commonDQ.js"/>
+  <include href="mysetup.js"/>
+  <include href="mgshelf-setup.js"/>
+  <include href="ng-magnify.js"/>
+  <include href="mgshelf.js"/>
+
+  <style name="page.head"><![CDATA[
+    <style type="text/css">
+      #question_$(this.label) .sq-mgshelf-container {
+        /*
+        width: $(this.styles.mgshelf.shelf_width)px;
+        */
+      }
+      #question_$(this.label) .sq-mgshelf-container .sq-mgshelf-cart,
+      #question_$(this.label) .sq-mgshelf-container .sq-mgshelf-magnify {
+        width: $(this.styles.mgshelf.shelf_width)px;
+        margin: auto;
+      }
+        #question_$(this.label) .sq-mgshelf-magnify .sq-mgshelf-large {
+          /*
+          background: url('$(this.styles.mgshelf.shelf_image)') no-repeat;
+          */
+        }
+        #question_$(this.label) .sq-mgshelf-magnify .magnify-glass {
+          \@if this.styles.mgshelf.disable_magnifier
+          width: 0;
+          height: 0;
+          -webkit-box-shadow: none;
+          -moz-box-shadow: none;
+          box-shadow: none;
+          \@endif
+        }
+
+_:-ms-lang(x), .ie10up, .slideshow-images { flex: 1; }
+    </style>
+
+    <!--[if IE 8]>
+    <style>
+      .modal-dialog {
+        width: 600px;
+        margin: 30px auto;
+      }
+    </style>
+    <![endif]-->
+
+  ]]></style>
+
+  <style name="survey.question.instructions" mode="after"><![CDATA[
+    <div class="sq-mgshelf-container" data-ng-controller="ContainerCtrl">
+      <div class="sq-mgshelf-loading" data-ng-class="{'sq-mgshelf-hidden': data.imagesLoaded && !delay && !data.completed}">
+        <div class="sq-mgshelf-loader" data-ng-show="!data.imagesLoaded">
+          <i class="fa fa-spinner fa-spin"></i>
+        </div>
+
+        <div class="sq-mgshelf-delay sq-mgshelf-hidden" data-ng-class="{ 'sq-mgshelf-hidden': !data.imagesLoaded || !delay }">
+          <span class="sq-mgshelf-delay-counter">{{ delay }}</span>
+        </div>
+
+        <div class="sq-mgshelf-completed-message sq-mgshelf-hidden" data-ng-class="{'sq-mgshelf-hidden': !data.completed}">
+          $(this.styles.mgshelf.completed_text)
+        </div>
+      </div>
+
+      <div class="sq-mgshelf-cart" data-ng-controller="CartCtrl">
+        <div class="sq-mgshelf-cart-icon" data-ng-show="cartCounter > 0"
+          ng-click="openCartDialog()">
+          <span class="fa fa-3x sq-mgshelf-cart-count">{{ cartCounter }}</span>
+          <i class="fa fa-shopping-cart fa-3x"></i>
+        </div>
+        <script type="text/ng-template" id="$(this.label)-cart.html">
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <div class="modal-body">
+                <table class="cart">
+                  <tr data-ng-repeat="item in items | purchasedItem" data-ng-class="($index % 2) ? 'odd' : 'even'">
+                    <td class="summary_image" ng-style="{'text-align': 'center'}"><img ng-style="{'max-width': '50px', 'max-height': '35px'}" ng-src="{{item.allImages[0]}}" /></td>
+	            <td class="name"> {{ item.name }} </td>
+                    <td class="quantity"><input type="number" data-ng-model="item.quantity" ng-change="calculateTotal()"/></td>
+                    <td> x </td>
+                    <td class="price align-right">{{ item.price | customCurrency:'$(this.styles.mgshelf.currency_sign)':'$(this.styles.mgshelf.currency_position)' }}</td>
+                    <td> = </td>
+                    <td class="subtotal align-right">{{ (item.price * item.quantity || 0) | customCurrency:'$(this.styles.mgshelf.currency_sign)':'$(this.styles.mgshelf.currency_position)' }}</td>
+                    <td class="remove"><i class="fa fa-times-circle" data-ng-click="item.quantity = 0; item.inCart = false"></i></td>
+                  </tr>
+                  <tr ng-show="total > 0">
+                    <td class="align-right" colspan="5">Total: </td>
+                    <td class="align-right">{{ total | customCurrency:'$(this.styles.mgshelf.currency_sign)':'$(this.styles.mgshelf.currency_position)' }}</td>
+                  </tr>
+                </table>
+              </div>
+              <div class="modal-footer">
+                <button type="button" class="bs-btn bs-btn-primary fa fa-check fa-2x" ng-click="ok()"></button>
+              </div>
+            </div>
+          </div>
+        </script>
+      </div>
+
+      <div class="sq-mgshelf-magnify-container" data-ng-controller="MagnifyCtrl">
+        <script type="text/ng-template" id="$(this.label)-detail.html">
+          <div class="modal-dialog" ng-style="{ width: item.width + 40 }">
+            <div class="modal-content">
+              <div class="modal-body" style="text-align: center">
+		      <!-- ng-style="{'max-width': item.setWidth}" = [AM] can add this to make the width work, which for some reason is redundant! -->
+		      <img ng-src="{{ item.allImages[item.currentImage] }}"/>
+		<div style="text-align: center" ng-show="popupShowNav">
+			<button type="button" class="bs-btn bs-btn-info" data-ng-class="{ 'disabled': disablePrev }" ng-click="prev()">Prev</button>
+			<button type="button" class="bs-btn bs-btn-info" data-ng-class="{ 'disabled': disableNext }" ng-click="next()">Next</button>
+                </div>
+                <div ng-style="{'max-width': '380px','margin':'auto','overflow':'hidden','display':'contents'}" ng-show="popupShowNav">
+                    	<div data-ng-repeat="img in item.allImages | limitTo:3" ng-style="{'display': 'inline-flex', 'margin':'10px','width':'20%'}"  data-ng-class="($index == item.currentImage) ? 'selected-image' : ''">
+				<img class="slideshow-images" data-ng-style="data.isIE && {'max-width': '100%', 'max-height': '50px', 'margin': 'auto', 'flex': '1'} || {'max-width': '100%', 'max-height': '50px', 'margin': 'auto'}" ng-src="{{img}}"/>
+                    	</div>
+                </div>
+                <ul class="sq-mgshelf-description" ng-show="!findability">
+                  <li ng-show="popupShowName">
+                    $(this.styles.mgshelf.name_text)
+                    {{ item.name }}
+                  </li>
+                  <li ng-show="popupShowPrice">
+                    $(this.styles.mgshelf.price_text)
+                    {{ item.price | customCurrency:'$(this.styles.mgshelf.currency_sign)':'$(this.styles.mgshelf.currency_position)' }}
+                  </li>
+                  <li ng-show="popupShowQuantity">
+                    $(this.styles.mgshelf.quantity_text)
+                    <input type="number" ng-init="item.quantity = item.quantity || 1" ng-model="item.quantity" placeholder="0"/>
+                    <div class="sq-mgshelf-detail-content-controls">
+                      <i class="fa fa-plus-square"
+                        data-ng-click="item.quantity = item.quantity + 1"></i>
+                      <i class="fa fa-minus-square"
+                        data-ng-click="item.quantity = (item.quantity) ? item.quantity - 1 : 0"></i>
+                    </div>
+                  </li>
+                  <li ng-show="popupShowSubtotal">
+                    $(this.styles.mgshelf.subtotal_text)
+                    {{ item.price * (item.quantity || 0) | customCurrency:'$(this.styles.mgshelf.currency_sign)':'$(this.styles.mgshelf.currency_position)' }}
+                  </li>
+                </ul>
+              </div>
+              <div class="modal-footer">
+                <button type="button" class="bs-btn bs-btn-warning" ng-click="cancel()">$(this.styles.mgshelf.cancel_text)</button>
+                <button type="button" class="bs-btn bs-btn-primary" ng-click="ok()">$(this.styles.mgshelf.purchase_text)</button>
+              </div>
+            </div>
+          </div>
+        </script>
+
+        <div class="sq-mgshelf-magnify" ng-click="checkCoord($event)">
+          <div class="sq-mgshelf-magnify" data-ng-magnify
+            \@if this.styles.mgshelf.disable_magnifier
+            data-image-src="{{ imageSrc }}">
+            \@else
+            data-image-src="{{ imageSrc }}"
+            data-glass-width="500"
+            data-glass-height="500">
+            \@endif
+          </div>
+        </div>
+      </div>
+
+      <div class="sq-mgshelf-noanswer-container" data-ng-controller="NoanswerCtrl">
+        <div class="sq-mgshelf-noanswer" data-ng-repeat="na in noanswers" data-ng-click="noanswerChanged(na)">
+          <span>
+            <i class="fa" data-ng-class="{ 'fa-square-o': !na.selected, 'fa-check-square-o': na.selected }"></i>
+          </span>
+          {{ na.text }}
+        </div>
+      </div>
+    </div>
+
+    \@if gv.hasQA(True) and gv.showCms()
+    <div class="surveyWarning" style="padding-top: 30px">
+      <div class="info">
+        <blockquote style="text-align: center;">The below results will not show to respondents. It is shown only in QA/CMS mode.</blockquote>
+      </div>
+    </div>
+    \@endif
+  ]]></style>
+
+  <style name="question.after" wrap="ready"><![CDATA[
+
+    var jsexport = ${jsexport()};
+    jsexport.lib = '[lib null]'.replace(/null/,'');
+    \@if gv.hasQA(True) and gv.showCms()
+    Survey.question.mgshelf.debug = true;
+    \@endif
+
+    // let's do simple hack and use this setup to add angular attributes using jquery
+    Survey.question.mgshelf.setup(jsexport);
+
+    // bootstrap angular app after the setup has complete the hack above
+    angular.module('mgshelf_$(this.label)', ['mgshelf']).value('options', $._expandAttrNamespace(jsexport, 'mgshelf'));
+    angular.bootstrap(document.getElementById('question_$(this.label)'), ['mgshelf_$(this.label)']);
+
+  ]]></style>
+</styles>

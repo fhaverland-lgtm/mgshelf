@@ -1,0 +1,40 @@
+<div class="find-coord">
+  <img class="find-coord-image" ng-src="{{ imageSrc }}">
+  <div class="find-coord-overlay"></div>
+  <div class="find-coord-spot" ng-repeat="row in rows" ng-style="getSpotStyle(row)" ng-click="editSpot($index)" jq-editable="" data-array="rows" data-array-index="$index">
+  </div>
+</div>
+<div class="custom-dialog-container" ng-show="dialog">
+  <div class="custom-dialog">
+    <div class="row">
+      <div class="col-md-12">
+        <form role="form">
+          <div class="form-group">
+            <label for="itemName">Item name:</label>
+            <input type="text" class="form-control" name="itemName" id="itemName" placeholder="Enter the item name" ng-class="{ hasError: hasError && !itemName }" ng-model="itemName">
+          </div>
+          <div class="form-group">
+            <label for="itemPrice">Item price:</label>
+            <input type="number" class="form-control" name="itemPrice" id="itemPrice" placeholder="Enter the item price" ng-class="{ hasError: hasError && !itemPrice }" ng-model="itemPrice">
+          </div>
+          <div class="form-group">
+            <label for="itemImage">Item image:</label>
+            <input type="text" class="form-control" name="itemImage" id="itemImage" placeholder="Enter the item image name" ng-class="{ hasError: hasError && !itemImage }" ng-model="itemImage">
+          </div>
+          <div class="form-group">
+            <label for="itemWidth">Item width:</label>
+            <input type="number" class="form-control" name="itemWidth" id="itemWidth" placeholder="Enter the item width" ng-model="itemWidth">
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-md-12">
+        <button type="button" ng-click="okDialog()" class="btn btn-lg btn-success pull-right">Ok</button>
+        <button type="button" ng-click="cancelDialog()" class="btn btn-lg btn-success pull-right">Cancel</button>
+        <button type="button" ng-click="deleteDialog()" class="btn btn-lg btn-danger pull-right" ng-show="spotEdit">Delete</button>
+      </div>
+    </div>
+  </div>
+  <div class="custom-dialog-overlay"></div>
+</div>

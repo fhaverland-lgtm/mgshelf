@@ -1,0 +1,553 @@
+<survey
+  name="Shopping Cart Shelf Demo"
+  compat="117"
+  state="testing"
+  autosave="0"
+  browserDupes=""
+  mobile="compat"
+  mobileDevices="smartphone,tablet"
+  extraVariables="source,record,ipAddress,decLang,list,userAgent">
+
+
+<number label="P1" optional="1" uses="mgshelf.3" size="5">
+  <mgshelf:shelf_image>[rel 2949-shelf_mini_1.jpg]</mgshelf:shelf_image>
+  <mgshelf:shelf_width>410</mgshelf:shelf_width>
+  <mgshelf:currency_sign>£</mgshelf:currency_sign>
+  <mgshelf:currency_position>before</mgshelf:currency_position>
+  <title>Assume for a moment that you have come to the store to shop for SPREADS products. Please select the products that you wish to purchase by clicking on the individual products on the shelf. You may purchase as many or as few products as you like.</title>
+  <comment>
+    <ul>
+      <li>If you would like to see a close-up of a product, click on the product.</li>
+      <li>If you would like to purchase a product, click on the product and select "Purchase" at the bottom of the close-up image. A "shopping cart" icon will appear on the product to confirm that you have purchased it successfully.</li>
+      <li>To change your mind about purchasing a product, click on the "shopping cart" icon then click on the "remove" icon. The "shopping cart" image will disappear from the product to confirm that you have removed it successfully.</li>
+      <li>Please do not use the buttons on the top of your browser window to navigate through the shelves. To progress through the shopping trip, click the "next" button on the bottom of your screen.</li>
+      <li>Please be sure to view the entire shelf before proceeding. You may need to scroll over/down to do so.</li>
+    </ul>
+  </comment>
+  <exec>
+P1.r1.c1.val = 2
+  </exec>
+  <col label="c1">Quantity</col>
+  <col label="c2">Order of click</col>
+  <col label="c3">Time opened</col>
+  <row label="r1">
+    <mgshelf:coord>21,197,255,537</mgshelf:coord>
+    <mgshelf:price>2.90</mgshelf:price>
+    <mgshelf:image>[rel item1.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Anchor - Lighter Spreadable 750g
+  </row>
+  <row label="r2">
+    <mgshelf:coord>257,225,472,536</mgshelf:coord>
+    <mgshelf:price>1.70</mgshelf:price>
+    <mgshelf:image>[rel item2.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Lurpak Slightly Salted Organic
+  </row>
+  <row label="r3">
+    <mgshelf:coord>473,225,685,536</mgshelf:coord>
+    <mgshelf:price>2.98</mgshelf:price>
+    <mgshelf:image>[rel item3.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Lurpak Unsalted
+  </row>
+  <row label="r4">
+    <mgshelf:coord>689,199,917,536</mgshelf:coord>
+    <mgshelf:price>2.00</mgshelf:price>
+    <mgshelf:image>[rel item4.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Clover Lighter
+  </row>
+  <row label="r5">
+    <mgshelf:coord>920,156,1075,536</mgshelf:coord>
+    <mgshelf:price>1.50</mgshelf:price>
+    <mgshelf:image>[rel item5.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Clover 250g
+  </row>
+  <row label="r6">
+    <mgshelf:coord>1081,187,1308,535</mgshelf:coord>
+    <mgshelf:price>3.64</mgshelf:price>
+    <mgshelf:image>[rel item6.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Benecol Light
+  </row>
+  <row label="r7">
+    <mgshelf:coord>1316,220,1510,536</mgshelf:coord>
+    <mgshelf:price>1.90</mgshelf:price>
+    <mgshelf:image>[rel item7.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Flora pro-active Olive
+  </row>
+  <row label="r8">
+    <mgshelf:coord>1518,219,1718,536</mgshelf:coord>
+    <mgshelf:price>1.90</mgshelf:price>
+    <mgshelf:image>[rel item8.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Flora pro-active Light
+  </row>
+  <row label="r9">
+    <mgshelf:coord>26,750,255,1086</mgshelf:coord>
+    <mgshelf:price>2.90</mgshelf:price>
+    <mgshelf:image>[rel item9.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Anchor - Lighter Spreadable 500g
+  </row>
+  <row label="r10">
+    <mgshelf:coord>261,708,477,1086</mgshelf:coord>
+    <mgshelf:price>1.60</mgshelf:price>
+    <mgshelf:image>[rel item10.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Lurpak Slightly Salted
+  </row>
+  <row label="r11">
+    <mgshelf:coord>491,672,711,1085</mgshelf:coord>
+    <mgshelf:price>2.98</mgshelf:price>
+    <mgshelf:image>[rel item11.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Lurpak Slightly Salted Lighter
+  </row>
+  <row label="r12">
+    <mgshelf:coord>718,751,1185,1086</mgshelf:coord>
+    <mgshelf:price>2.00</mgshelf:price>
+    <mgshelf:image>[rel item12.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Clover 500g
+  </row>
+  <row label="r13">
+    <mgshelf:coord>1202,731,1435,1086</mgshelf:coord>
+    <mgshelf:price>3.00</mgshelf:price>
+    <mgshelf:image>[rel item13.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Tesco Low Fat - Cholesterol Reducing Spread
+  </row>
+  <row label="r14">
+    <mgshelf:coord>1450,745,1683,1086</mgshelf:coord>
+    <mgshelf:price>1.95</mgshelf:price>
+    <mgshelf:image>[rel item14.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Flora Buttery
+  </row>
+  <row label="r15">
+    <mgshelf:coord>28,1277,256,1622</mgshelf:coord>
+    <mgshelf:price>1.90</mgshelf:price>
+    <mgshelf:image>[rel item15.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Bertolli
+  </row>
+  <row label="r16">
+    <mgshelf:coord>262,1277,489,1623</mgshelf:coord>
+    <mgshelf:price>1.90</mgshelf:price>
+    <mgshelf:image>[rel item16.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Bertolli Light
+  </row>
+  <row label="r17">
+    <mgshelf:coord>493,1286,948,1623</mgshelf:coord>
+    <mgshelf:price>1.80</mgshelf:price>
+    <mgshelf:image>[rel item17.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Utterly Butterly
+  </row>
+  <row label="r18">
+    <mgshelf:coord>961,1273,1060,1622</mgshelf:coord>
+    <mgshelf:price>1.98</mgshelf:price>
+    <mgshelf:image>[rel item18.jpg]</mgshelf:image>
+    <mgshelf:width>100</mgshelf:width>
+    Flora Cuisine
+  </row>
+  <row label="r19">
+    <mgshelf:coord>1060,1225,1257,1623</mgshelf:coord>
+    <mgshelf:price>1.15</mgshelf:price>
+    <mgshelf:image>[rel item19.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Flora Original
+  </row>
+  <row label="r20">
+    <mgshelf:coord>1260,1223,1455,1623</mgshelf:coord>
+    <mgshelf:price>1.15</mgshelf:price>
+    <mgshelf:image>[rel item20.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Flora Light
+  </row>
+  <row label="r21">
+    <mgshelf:coord>1459,1279,1688,1623</mgshelf:coord>
+    <mgshelf:price>1.70</mgshelf:price>
+    <mgshelf:image>[rel item21.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Flora Lighter than Light
+  </row>
+  <row label="r22">
+    <mgshelf:coord>8,1853,278,2191</mgshelf:coord>
+    <mgshelf:price>3.89</mgshelf:price>
+    <mgshelf:image>[rel item22.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Countrylife 750g
+  </row>
+  <row label="r23">
+    <mgshelf:coord>280,1772,495,2191</mgshelf:coord>
+    <mgshelf:price>2.98</mgshelf:price>
+    <mgshelf:image>[rel item23.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Lurpak with Olive Oil
+  </row>
+  <row label="r24">
+    <mgshelf:coord>498,1772,713,2191</mgshelf:coord>
+    <mgshelf:price>2.98</mgshelf:price>
+    <mgshelf:image>[rel item24.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Lurpak Lightest
+  </row>
+  <row label="r25">
+    <mgshelf:coord>717,1908,991,2191</mgshelf:coord>
+    <mgshelf:price>2.80</mgshelf:price>
+    <mgshelf:image>[rel item25.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    I can't believe it's not Butter
+  </row>
+  <row label="r26">
+    <mgshelf:coord>994,1761,1269,2191</mgshelf:coord>
+    <mgshelf:price>2.49</mgshelf:price>
+    <mgshelf:image>[rel item26.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Tesco Olive Spread
+  </row>
+  <row label="r27">
+    <mgshelf:coord>1273,1854,1500,2191</mgshelf:coord>
+    <mgshelf:price>1.80</mgshelf:price>
+    <mgshelf:image>[rel item27.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Yum Olive Spread
+  </row>
+  <row label="r28">
+    <mgshelf:coord>1502,1840,1731,2191</mgshelf:coord>
+    <mgshelf:price>1.70</mgshelf:price>
+    <mgshelf:image>[rel item28.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Flora Light
+  </row>
+  <row label="r29">
+    <mgshelf:coord>31,2346,261,2688</mgshelf:coord>
+    <mgshelf:price>3.00</mgshelf:price>
+    <mgshelf:image>[rel item29.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Countrylife
+  </row>
+  <row label="r30">
+    <mgshelf:coord>282,2343,512,2691</mgshelf:coord>
+    <mgshelf:price>1.09</mgshelf:price>
+    <mgshelf:image>[rel item30.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Stork
+  </row>
+  <row label="r31">
+    <mgshelf:coord>515,2338,747,2691</mgshelf:coord>
+    <mgshelf:price>2.50</mgshelf:price>
+    <mgshelf:image>[rel item31.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Butterpak
+  </row>
+  <row label="r32">
+    <mgshelf:coord>752,2347,982,2691</mgshelf:coord>
+    <mgshelf:price>1.80</mgshelf:price>
+    <mgshelf:image>[rel item32.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    I can't believe it's not butter
+  </row>
+  <row label="r33">
+    <mgshelf:coord>987,2350,1219,2691</mgshelf:coord>
+    <mgshelf:price>1.25</mgshelf:price>
+    <mgshelf:image>[rel item33.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Tesco Sunflower Spread
+  </row>
+  <row label="r34">
+    <mgshelf:coord>1225,2349,1457,2692</mgshelf:coord>
+    <mgshelf:price>1.25</mgshelf:price>
+    <mgshelf:image>[rel item34.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Tesco Sunflower Spread Light
+  </row>
+  <row label="r35">
+    <mgshelf:coord>1462,2344,1695,2693</mgshelf:coord>
+    <mgshelf:price>1.70</mgshelf:price>
+    <mgshelf:image>[rel item35.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Flora Original
+  </row>
+</number>
+
+<suspend/>
+
+
+<html label="F1_intro" where="survey">Next, you are going to see the display of SPREADS products again. When you see the display, please find <span style="color: blue;">FLORA LIGHT</span>.
+<br/><br/>
+When you find this product, please use your mouse and click on the center of the product to continue.
+<br/><br/>
+When you are ready, click "continue" to begin.</html>
+
+<suspend/>
+
+
+<number label="F1" optional="1" uses="mgshelf.3" size="5">
+  <mgshelf:shelf_image>[rel 2949-shelf_mini_1.jpg]</mgshelf:shelf_image>
+  <mgshelf:shelf_width>410</mgshelf:shelf_width>
+  <mgshelf:currency_sign>£</mgshelf:currency_sign>
+  <mgshelf:currency_position>before</mgshelf:currency_position>
+  <mgshelf:delay>3</mgshelf:delay>
+  <mgshelf:findability>1</mgshelf:findability>
+  <title>Again, you are looking for <span style="color: blue;">FLORA LIGHT</span>.</title>
+  <col label="c1">Quantity</col>
+  <col label="c2">Order of click</col>
+  <col label="c3">Time opened</col>
+  <row label="r1">
+    <mgshelf:coord>21,197,255,537</mgshelf:coord>
+    <mgshelf:price>2.90</mgshelf:price>
+    <mgshelf:image>[rel item1.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Anchor - Lighter Spreadable 750g
+  </row>
+  <row label="r2">
+    <mgshelf:coord>257,225,472,536</mgshelf:coord>
+    <mgshelf:price>1.70</mgshelf:price>
+    <mgshelf:image>[rel item2.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Lurpak Slightly Salted Organic
+  </row>
+  <row label="r3">
+    <mgshelf:coord>473,225,685,536</mgshelf:coord>
+    <mgshelf:price>2.98</mgshelf:price>
+    <mgshelf:image>[rel item3.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Lurpak Unsalted
+  </row>
+  <row label="r4">
+    <mgshelf:coord>689,199,917,536</mgshelf:coord>
+    <mgshelf:price>2.00</mgshelf:price>
+    <mgshelf:image>[rel item4.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Clover Lighter
+  </row>
+  <row label="r5">
+    <mgshelf:coord>920,156,1075,536</mgshelf:coord>
+    <mgshelf:price>1.50</mgshelf:price>
+    <mgshelf:image>[rel item5.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Clover 250g
+  </row>
+  <row label="r6">
+    <mgshelf:coord>1081,187,1308,535</mgshelf:coord>
+    <mgshelf:price>3.64</mgshelf:price>
+    <mgshelf:image>[rel item6.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Benecol Light
+  </row>
+  <row label="r7">
+    <mgshelf:coord>1316,220,1510,536</mgshelf:coord>
+    <mgshelf:price>1.90</mgshelf:price>
+    <mgshelf:image>[rel item7.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Flora pro-active Olive
+  </row>
+  <row label="r8">
+    <mgshelf:coord>1518,219,1718,536</mgshelf:coord>
+    <mgshelf:price>1.90</mgshelf:price>
+    <mgshelf:image>[rel item8.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Flora pro-active Light
+  </row>
+  <row label="r9">
+    <mgshelf:coord>26,750,255,1086</mgshelf:coord>
+    <mgshelf:price>2.90</mgshelf:price>
+    <mgshelf:image>[rel item9.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Anchor - Lighter Spreadable 500g
+  </row>
+  <row label="r10">
+    <mgshelf:coord>261,708,477,1086</mgshelf:coord>
+    <mgshelf:price>1.60</mgshelf:price>
+    <mgshelf:image>[rel item10.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Lurpak Slightly Salted
+  </row>
+  <row label="r11">
+    <mgshelf:coord>491,672,711,1085</mgshelf:coord>
+    <mgshelf:price>2.98</mgshelf:price>
+    <mgshelf:image>[rel item11.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Lurpak Slightly Salted Lighter
+  </row>
+  <row label="r12">
+    <mgshelf:coord>718,751,1185,1086</mgshelf:coord>
+    <mgshelf:price>2.00</mgshelf:price>
+    <mgshelf:image>[rel item12.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Clover 500g
+  </row>
+  <row label="r13">
+    <mgshelf:coord>1202,731,1435,1086</mgshelf:coord>
+    <mgshelf:price>3.00</mgshelf:price>
+    <mgshelf:image>[rel item13.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Tesco Low Fat - Cholesterol Reducing Spread
+  </row>
+  <row label="r14">
+    <mgshelf:coord>1450,745,1683,1086</mgshelf:coord>
+    <mgshelf:price>1.95</mgshelf:price>
+    <mgshelf:image>[rel item14.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Flora Buttery
+  </row>
+  <row label="r15">
+    <mgshelf:coord>28,1277,256,1622</mgshelf:coord>
+    <mgshelf:price>1.90</mgshelf:price>
+    <mgshelf:image>[rel item15.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Bertolli
+  </row>
+  <row label="r16">
+    <mgshelf:coord>262,1277,489,1623</mgshelf:coord>
+    <mgshelf:price>1.90</mgshelf:price>
+    <mgshelf:image>[rel item16.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Bertolli Light
+  </row>
+  <row label="r17">
+    <mgshelf:coord>493,1286,948,1623</mgshelf:coord>
+    <mgshelf:price>1.80</mgshelf:price>
+    <mgshelf:image>[rel item17.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Utterly Butterly
+  </row>
+  <row label="r18">
+    <mgshelf:coord>961,1273,1060,1622</mgshelf:coord>
+    <mgshelf:price>1.98</mgshelf:price>
+    <mgshelf:image>[rel item18.jpg]</mgshelf:image>
+    <mgshelf:width>100</mgshelf:width>
+    Flora Cuisine
+  </row>
+  <row label="r19">
+    <mgshelf:coord>1060,1225,1257,1623</mgshelf:coord>
+    <mgshelf:price>1.15</mgshelf:price>
+    <mgshelf:image>[rel item19.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Flora Original
+  </row>
+  <row label="r20">
+    <mgshelf:coord>1260,1223,1455,1623</mgshelf:coord>
+    <mgshelf:price>1.15</mgshelf:price>
+    <mgshelf:image>[rel item20.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Flora Light
+  </row>
+  <row label="r21">
+    <mgshelf:coord>1459,1279,1688,1623</mgshelf:coord>
+    <mgshelf:price>1.70</mgshelf:price>
+    <mgshelf:image>[rel item21.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Flora Lighter than Light
+  </row>
+  <row label="r22">
+    <mgshelf:coord>8,1853,278,2191</mgshelf:coord>
+    <mgshelf:price>3.89</mgshelf:price>
+    <mgshelf:image>[rel item22.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Countrylife 750g
+  </row>
+  <row label="r23">
+    <mgshelf:coord>280,1772,495,2191</mgshelf:coord>
+    <mgshelf:price>2.98</mgshelf:price>
+    <mgshelf:image>[rel item23.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Lurpak with Olive Oil
+  </row>
+  <row label="r24">
+    <mgshelf:coord>498,1772,713,2191</mgshelf:coord>
+    <mgshelf:price>2.98</mgshelf:price>
+    <mgshelf:image>[rel item24.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Lurpak Lightest
+  </row>
+  <row label="r25">
+    <mgshelf:coord>717,1908,991,2191</mgshelf:coord>
+    <mgshelf:price>2.80</mgshelf:price>
+    <mgshelf:image>[rel item25.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    I can't believe it's not Butter
+  </row>
+  <row label="r26">
+    <mgshelf:coord>994,1761,1269,2191</mgshelf:coord>
+    <mgshelf:price>2.49</mgshelf:price>
+    <mgshelf:image>[rel item26.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Tesco Olive Spread
+  </row>
+  <row label="r27">
+    <mgshelf:coord>1273,1854,1500,2191</mgshelf:coord>
+    <mgshelf:price>1.80</mgshelf:price>
+    <mgshelf:image>[rel item27.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Yum Olive Spread
+  </row>
+  <row label="r28">
+    <mgshelf:coord>1502,1840,1731,2191</mgshelf:coord>
+    <mgshelf:price>1.70</mgshelf:price>
+    <mgshelf:image>[rel item28.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Flora Light
+  </row>
+  <row label="r29">
+    <mgshelf:coord>31,2346,261,2688</mgshelf:coord>
+    <mgshelf:price>3.00</mgshelf:price>
+    <mgshelf:image>[rel item29.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Countrylife
+  </row>
+  <row label="r30">
+    <mgshelf:coord>282,2343,512,2691</mgshelf:coord>
+    <mgshelf:price>1.09</mgshelf:price>
+    <mgshelf:image>[rel item30.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Stork
+  </row>
+  <row label="r31">
+    <mgshelf:coord>515,2338,747,2691</mgshelf:coord>
+    <mgshelf:price>2.50</mgshelf:price>
+    <mgshelf:image>[rel item31.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Butterpak
+  </row>
+  <row label="r32">
+    <mgshelf:coord>752,2347,982,2691</mgshelf:coord>
+    <mgshelf:price>1.80</mgshelf:price>
+    <mgshelf:image>[rel item32.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    I can't believe it's not butter
+  </row>
+  <row label="r33">
+    <mgshelf:coord>987,2350,1219,2691</mgshelf:coord>
+    <mgshelf:price>1.25</mgshelf:price>
+    <mgshelf:image>[rel item33.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Tesco Sunflower Spread
+  </row>
+  <row label="r34">
+    <mgshelf:coord>1225,2349,1457,2692</mgshelf:coord>
+    <mgshelf:price>1.25</mgshelf:price>
+    <mgshelf:image>[rel item34.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Tesco Sunflower Spread Light
+  </row>
+  <row label="r35">
+    <mgshelf:coord>1462,2344,1695,2693</mgshelf:coord>
+    <mgshelf:price>1.70</mgshelf:price>
+    <mgshelf:image>[rel item35.jpg]</mgshelf:image>
+    <mgshelf:width>300</mgshelf:width>
+    Flora Original
+  </row>
+</number>
+
+<suspend/>
+
+
+</survey>

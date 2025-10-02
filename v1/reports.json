@@ -1,0 +1,49 @@
+{
+ "banners": [],
+ "tablesets": [],
+ "reports": [
+  {
+   "version": 2,
+   "createdOn": 1386176413,
+   "settings": {
+    "tables": {},
+    "rows": {},
+    "verySmallSample": 30,
+    "legacyConverted": [
+     "@R"
+    ],
+    "sigtestMinor": 90,
+    "stats.prec": 2,
+    "sigtestMajor": 95,
+    "charts": {},
+    "pct": 0,
+    "objects": {
+     "F1_DQ_hidden": {
+      "stats": [
+       "mean",
+       "median",
+       "stddev"
+      ],
+      "summary": [
+       "mean"
+      ]
+     },
+     "P1_DQ_hidden": {
+      "stats": [
+       "mean",
+       "median",
+       "stddev"
+      ],
+      "summary": [
+       "mean"
+      ]
+     }
+    },
+    "smallSample": 100,
+    "hp": null
+   },
+   "updatedOn": 1386176413,
+   "id": "Default"
+  }
+ ]
+}

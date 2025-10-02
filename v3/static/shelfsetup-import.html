@@ -1,0 +1,22 @@
+<div class="row show-grid">
+  <div class="col-md-12">
+    <h2>Great! You can import your previous setup</h2>
+  </div>
+</div>
+
+<div class="row show-grid">
+  <div class="col-md-12">
+    <form role="form">
+      <div class="form-group">
+        <label for="import-xml">You can copy the XML from the XML editor and paste it here</label>
+        <textarea class="form-control" id="importXml" rows="10" required="" ng-change="evaluateXml()" ng-class="{ hasError: hasError }" ng-model="importXml"></textarea>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="row show-grid">
+  <div class="col-md-12">
+    <a ng-href="#!/setup" class="btn btn-lg btn-success pull-right">Next</a>
+  </div>
+</div>
